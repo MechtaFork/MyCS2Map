@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Publish to GitHub: https://github.com/ALEXalesha/MyCS2Map
+# Publish to GitHub: https://github.com/MechtaFork/MyCS2Map
 #
 #   bash tools/publish_github.sh            # code only
 #   bash tools/publish_github.sh vX.Y.Z     # code and tag
@@ -37,8 +37,8 @@ set -euo pipefail
 
 export PATH="$PATH:/c/Program Files/GitHub CLI"
 REPO=ALEXalesha/MyCS2Map
-PUBLIC_EMAIL=203467574+ALEXalesha@users.noreply.github.com
-PUBLIC_NAME=ALEXalesha
+PUBLIC_EMAIL=203467574+MechtaFork@users.noreply.github.com
+PUBLIC_NAME=MechtaFork
 THIRD_PARTY="de_mygame/sounds de_mygame/RadGen de_mygame/materials/radgen de_mygame/maps/content_examples"
 TAG="${1:-}"
 
