@@ -20,7 +20,7 @@
 # file contents across the whole history:
 #   - the author's e-mail       -> the GitHub account's noreply address;
 #   - the Gitea server address  -> gitea.local;
-#   - the full name / surname   -> the nick ALEXalesha (plus git config publish.privateExtra);
+#   - the full name / surname   -> the nick MechtaFork (plus git config publish.privateExtra);
 #   - the local projects folder -> C:\Projects, the Drive folder in any spelling -> Projects;
 #   - Steam user ids from this PC -> 0.
 # None of these strings is written here: the e-mail comes from git config user.email,
@@ -36,7 +36,7 @@
 set -euo pipefail
 
 export PATH="$PATH:/c/Program Files/GitHub CLI"
-REPO=ALEXalesha/MyCS2Map
+REPO=MechtaFork/MyCS2Map
 PUBLIC_EMAIL=203467574+MechtaFork@users.noreply.github.com
 PUBLIC_NAME=MechtaFork
 THIRD_PARTY="de_mygame/sounds de_mygame/RadGen de_mygame/materials/radgen de_mygame/maps/content_examples"
