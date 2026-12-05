@@ -103,8 +103,8 @@ git remote get-url github >/dev/null 2>&1 || git remote add github "https://gith
 # --- authors, messages and third-party files ---------------------------------------
 git branch -f github-main main
 FILTER_BRANCH_SQUELCH_WARNING=1 git filter-branch -f --prune-empty --env-filter "
-  if [ \"\$GIT_AUTHOR_EMAIL\" = '$PRIVATE_EMAIL' ]; then export GIT_AUTHOR_EMAIL='$PUBLIC_EMAIL'; fi
-  if [ \"\$GIT_COMMITTER_EMAIL\" = '$PRIVATE_EMAIL' ]; then export GIT_COMMITTER_EMAIL='$PUBLIC_EMAIL'; fi
+  if [ \"\$GIT_AUTHOR_EMAIL\" = '$PRIVATE_EMAIL' ]; then export GIT_AUTHOR_EMAIL='$PUBLIC_EMAIL' GIT_AUTHOR_NAME=MechtaFork; fi
+  if [ \"\$GIT_COMMITTER_EMAIL\" = '$PRIVATE_EMAIL' ]; then export GIT_COMMITTER_EMAIL='$PUBLIC_EMAIL' GIT_COMMITTER_NAME=MechtaFork; fi
   if [ \"\$GIT_AUTHOR_NAME\" = '$PRIVATE_NAME' ]; then export GIT_AUTHOR_NAME='$PUBLIC_NAME'; fi
   if [ \"\$GIT_COMMITTER_NAME\" = '$PRIVATE_NAME' ]; then export GIT_COMMITTER_NAME='$PUBLIC_NAME'; fi
 " --msg-filter "sed -E -f '$SEDFILE'" \
